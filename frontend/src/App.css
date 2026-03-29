@@ -1,0 +1,114 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f0f2f5; color: #222; }
+
+.app { max-width: 1280px; margin: 0 auto; padding: 20px; }
+
+/* ── Header ── */
+.app-header {
+  background: #1F3864; color: white;
+  padding: 12px 24px; margin-bottom: 20px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.app-header h1 { font-size: 18px; font-weight: 700; margin: 0; }
+.header-right  { display: flex; align-items: center; gap: 10px; }
+.header-username { font-size: 13px; color: #b0c4de; }
+
+/* ── Role badges ── */
+.role-badge { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 20px; white-space: nowrap; }
+.badge-admin   { background: #fde68a; color: #92400e; }
+.badge-analyst { background: #bbf7d0; color: #065f46; }
+.badge-store   { background: #bfdbfe; color: #1e3a8a; }
+
+/* ── Tab / logout buttons ── */
+.tab-btn { background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.3); border-radius: 3px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.tab-btn:hover, .tab-btn.active { background: rgba(255,255,255,0.25); }
+.btn-logout { background: rgba(255,255,255,0.12); color: #fca5a5; border: 1px solid rgba(255,255,255,0.2); border-radius: 3px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.btn-logout:hover { background: rgba(220,38,38,0.2); }
+
+/* ── Cards ── */
+.card { background: white; border: 1px solid #e5e7eb; border-radius: 6px; padding: 16px; margin-bottom: 16px; }
+.card h2 { font-size: 14px; font-weight: 700; margin: 0 0 12px; color: #1F3864; border-bottom: 1px solid #f3f4f6; padding-bottom: 8px; }
+.card-header-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; border-bottom: 1px solid #f3f4f6; padding-bottom: 8px; }
+.card-header-row h2 { margin: 0; border: none; padding: 0; }
+
+/* ── Info banner ── */
+.info-banner { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 4px; color: #1e40af; font-size: 13px; padding: 8px 12px; margin-bottom: 10px; }
+
+/* ── Buttons ── */
+.btn { padding: 7px 16px; border: none; border-radius: 3px; font-size: 13px; cursor: pointer; font-weight: 500; }
+.btn-primary   { background: #1F3864; color: white; }
+.btn-primary:hover { background: #16294d; }
+.btn-primary:disabled { background: #9ca3af; cursor: not-allowed; }
+.btn-secondary { background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; }
+.btn-secondary:hover { background: #e5e7eb; }
+.btn-danger  { background: #dc2626; color: white; }
+.btn-danger:hover { background: #b91c1c; }
+.btn-success { background: #16a34a; color: white; }
+.btn-success:hover { background: #15803d; }
+.btn-sm      { padding: 4px 10px; font-size: 12px; }
+.btn-full    { width: 100%; }
+
+/* ── Upload ── */
+.upload-area { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.upload-area input[type="file"] { border: 1px solid #d1d5db; padding: 6px; border-radius: 3px; font-size: 13px; }
+.upload-result { margin-top: 10px; padding: 10px 14px; border-radius: 4px; font-size: 13px; }
+.upload-result.success { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.upload-result.error   { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+.upload-result ul { margin-top: 6px; padding-left: 18px; }
+
+/* ── Filters ── */
+.filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+.filter-group { display: flex; flex-direction: column; gap: 4px; }
+.filter-group label { font-size: 12px; color: #6b7280; font-weight: 600; }
+.filter-group input { border: 1px solid #d1d5db; border-radius: 3px; padding: 6px 8px; width: 160px; font-size: 13px; }
+.filter-actions { display: flex; gap: 8px; align-items: flex-end; padding-bottom: 1px; }
+
+/* ── Table ── */
+.table-info     { font-size: 13px; color: #6b7280; margin-bottom: 8px; }
+.table-wrapper  { overflow-x: auto; }
+table           { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead th        { background: #1F3864; color: white; padding: 9px 10px; text-align: left; white-space: nowrap; font-size: 12px; }
+tbody tr        { border-bottom: 1px solid #f3f4f6; }
+tbody tr:hover  { background: #f9fafb; }
+tbody td        { padding: 7px 10px; vertical-align: middle; }
+tbody tr.editing { background: #fefce8; }
+tbody td input  { border: 1px solid #9ca3af; border-radius: 3px; padding: 4px 6px; width: 100%; font-size: 12px; }
+.action-btns    { display: flex; gap: 6px; white-space: nowrap; }
+
+/* ── Pagination ── */
+.pagination { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 13px; }
+.pagination button { padding: 5px 12px; border: 1px solid #d1d5db; background: white; border-radius: 3px; font-size: 13px; cursor: pointer; }
+.pagination button:hover:not(:disabled) { background: #f3f4f6; }
+.pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+.page-info      { color: #6b7280; }
+.prefetch-note  { font-size: 12px; color: #9ca3af; }
+
+/* ── Loading / empty ── */
+.loading { text-align: center; padding: 30px; color: #9ca3af; font-size: 14px; }
+.empty   { text-align: center; padding: 30px; color: #d1d5db; font-size: 14px; }
+
+/* ── Login ── */
+.login-wrapper  { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f0f2f5; }
+.login-box      { background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 36px; width: 420px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.login-header   { text-align: center; margin-bottom: 24px; }
+.login-header h1 { font-size: 22px; color: #1F3864; margin: 0 0 4px; }
+.login-header p  { font-size: 13px; color: #9ca3af; margin: 0; }
+.login-form     { display: flex; flex-direction: column; gap: 14px; }
+.form-group     { display: flex; flex-direction: column; gap: 5px; }
+.form-group label { font-size: 13px; font-weight: 600; color: #374151; }
+.form-group input,
+.form-group select { border: 1px solid #d1d5db; border-radius: 4px; padding: 9px 10px; font-size: 14px; }
+.form-group input:focus,
+.form-group select:focus { outline: none; border-color: #1F3864; }
+.login-error    { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; border-radius: 4px; padding: 9px 12px; font-size: 13px; }
+.login-hint     { margin-top: 20px; padding: 12px; background: #f8fafc; border-radius: 4px; border: 1px solid #e5e7eb; font-size: 12px; color: #6b7280; }
+.login-hint strong { display: block; margin-bottom: 8px; color: #374151; }
+.hint-table     { width: 100%; border-collapse: collapse; }
+.hint-table th,
+.hint-table td  { padding: 4px 8px; border: 1px solid #e5e7eb; font-size: 12px; }
+.hint-table th  { background: #f3f4f6; font-weight: 600; }
+
+/* ── User management form ── */
+.user-form      { background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 4px; padding: 14px; margin-bottom: 14px; }
+.form-row       { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+.form-row .form-group { flex: 1; min-width: 140px; }
